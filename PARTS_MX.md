@@ -3,7 +3,7 @@
 # MX Parts
 
 - ✅ Required
-- ❌ Optional
+- ⚪ Optional
 
 ## Electronics
 
@@ -17,9 +17,9 @@
 | ✅ | 42+ | [MX Hotswap Sockets](https://cannonkeys.com/products/kailh-mx-hotswap-sockets) | For plugging your switches into. |
 | ✅ | 2 | [Mill Max Low Profile Sockets & Pins](https://splitkb.com/products/mill-max-low-profile-sockets?variant=31945995845709) | For socketing the nice!nano. Make sure you get the Mil Max pins with it! |
 | ✅ | 2 | [Reset Switches](https://splitkb.com/products/reset-buttons) | Tactile SMD reset switches. |
-| ❌ | 1-2 | [nice!view Display](https://nicekeyboards.com/nice-view/) | The left is the most important, as it shows active bluetooth state and profile. Be sure to get pins/sockets that accomodate your socketing height of the nice!nano. |
-| ❌ | 1-2 | [Alps EC11 Rotary Encoder](https://www.mouser.com/ProductDetail/Alps-Alpine/EC11N1524402?qs=W%2FMpXkg%252BdQ5mmk2EdvtXAA%3D%3D) | Alps Alpine EC11N1524402 or EC11 compatible encoder. |
-| ❌ | 1 | [Azoteq TPS43 Touchpad Module](https://holykeebs.com/products/touchpad-module) | Replaces the right encoder. Requires 5 wires (SDA, SCL, RDY, VCC, GND) to the nice!nano. See [wiring guide](WIRING_TRACKPAD.md). |
+| ⚪ | 1-2 | [nice!view Display](https://nicekeyboards.com/nice-view/) | The left is the most important, as it shows active bluetooth state and profile. Be sure to get pins/sockets that accomodate your socketing height of the nice!nano. |
+| ⚪ | 1-2 | [Alps EC11 Rotary Encoder](https://www.mouser.com/ProductDetail/Alps-Alpine/EC11N1524402?qs=W%2FMpXkg%252BdQ5mmk2EdvtXAA%3D%3D) | Alps Alpine EC11N1524402 or EC11 compatible encoder. |
+| ⚪ | 1 | [Azoteq TPS43 Touchpad Module](https://holykeebs.com/products/touchpad-module) | Replaces the right encoder. Requires 5 wires (SDA, SCL, RDY, VCC, GND) to the nice!nano. See [wiring guide](WIRING_TRACKPAD.md). |
 
 ## Switches & Keycaps
 
@@ -27,15 +27,15 @@
 |----------|---------|------|-------|
 | ✅ | 42+ | MX Switches | MX-compatible switch set. |
 | ✅ | 42+ | MX Keycaps | MX-compatible keycap set. |
-| ❌ | 1-2 | [Encoder Rotary Knobs](https://www.gloriousgaming.com/products/gmmk-pro-keyboard-rotary-knob) | Any EC11-compatible knobs if you installed an encoder. |
+| ⚪ | 1-2 | [Encoder Rotary Knobs](https://www.gloriousgaming.com/products/gmmk-pro-keyboard-rotary-knob) | Any EC11-compatible knobs if you installed an encoder. |
 
 ## Plates & Case
 
 | Required | Quantity | Part | Notes |
 |----------|---------|------|-------|
-| ❌ | 2 | [OLED Cover Kit](https://keebd.com/en-us/products/corne-acrylic-oled-cover-kit) | Protective acrylic covers. If you find these without the standoffs and screws, you'll need to get those yourself. |
-| ❌ | 2 | [SplitKB Tenting Pucks](https://splitkb.com/products/tenting-puck?_pos=1&_sid=b9942abea&_ss=r) | Mounted to the PCB via 4 included screws. May have options that include the Manfrotto MP3-BK. |
-| ❌ | 2 | [Small Desk Tripod](https://www.manfrotto.com/global-en/pocket-support-large-black-mp3-bk/) | Manfrotto MP3-BK Pocket Tripod or similar. Only if you didn't get it bundled above. |
+| ⚪ | 2 | [OLED Cover Kit](https://keebd.com/en-us/products/corne-acrylic-oled-cover-kit) | Protective acrylic covers. If you find these without the standoffs and screws, you'll need to get those yourself. |
+| ⚪ | 2 | [SplitKB Tenting Pucks](https://splitkb.com/products/tenting-puck?_pos=1&_sid=b9942abea&_ss=r) | Mounted to the PCB via 4 included screws. May have options that include the Manfrotto MP3-BK. |
+| ⚪ | 2 | [Small Desk Tripod](https://www.manfrotto.com/global-en/pocket-support-large-black-mp3-bk/) | Manfrotto MP3-BK Pocket Tripod or similar. Only if you didn't get it bundled above. |
 
 ## Hardware
 
