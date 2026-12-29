@@ -2,6 +2,9 @@
 
 # MX Parts
 
+- ✅ Required
+- ❌ Optional
+
 ## Electronics
 
 | Required | Quantity | Part | Notes |
