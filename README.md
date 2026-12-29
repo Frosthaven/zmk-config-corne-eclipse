@@ -20,6 +20,16 @@ The Corne Eclipse is a highly customized wireless Corne MX.
 - Native support for heftier side mounted power switches
 - Native support for tenting puck
 
+## Related Repositories
+
+- Frosthaven/zmk-config-corne-eclipse
+- [ashb13/zmk-config-corne-eclipse](https://github.com/ashb13/zmk-config-corne-eclipse)
+- [Frosthaven/zmk-config-corne-eclipse-v2](https://github.com/Frosthaven/zmk-config-corne-eclipse-v2)
+- [Frosthaven/zmk](https://github.com/Frosthaven/zmk)
+- [Frosthaven/zmk-ext-power-smart-idle](https://github.com/Frosthaven/zmk-ext-power-smart-idle)
+- [Frosthaven/zmk-driver-azoteq-iqs5xx](https://github.com/Frosthaven/zmk-driver-azoteq-iqs5xx)
+- [Frosthaven/cirque-input-module](https://github.com/Frosthaven/cirque-input-module)
+
 ## Custom Shield Casing Design
 
 Based on Void's case.
