@@ -23,8 +23,6 @@ The Corne Eclipse is a highly customized wireless Corne MX.
 ## Related Repositories
 
 - Frosthaven/zmk-config-corne-eclipse
-- [ashb13/zmk-config-corne-eclipse](https://github.com/ashb13/zmk-config-corne-eclipse)
-- [Frosthaven/zmk-config-corne-eclipse-v2](https://github.com/Frosthaven/zmk-config-corne-eclipse-v2)
 - [Frosthaven/zmk](https://github.com/Frosthaven/zmk)
 - [Frosthaven/zmk-ext-power-smart-idle](https://github.com/Frosthaven/zmk-ext-power-smart-idle)
 - [Frosthaven/zmk-driver-azoteq-iqs5xx](https://github.com/Frosthaven/zmk-driver-azoteq-iqs5xx)
