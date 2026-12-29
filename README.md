@@ -12,14 +12,6 @@ The Corne Eclipse is a highly customized wireless Corne MX.
 
 *This was a project I initially finished in 2021. Finally updated and open sourced!*
 
-## Custom Circuit Board Design
-
-- JST port with line passthrough for undercarriage battery storage
-- Native support for dual nice!view displays
-- Native support for dual Alps EC11/EC12 encoders
-- Native support for heftier side mounted power switches
-- Native support for tenting puck
-
 ## Related Repositories
 
 - Frosthaven/zmk-config-corne-eclipse
@@ -27,6 +19,14 @@ The Corne Eclipse is a highly customized wireless Corne MX.
 - [Frosthaven/zmk-ext-power-smart-idle](https://github.com/Frosthaven/zmk-ext-power-smart-idle)
 - [Frosthaven/zmk-driver-azoteq-iqs5xx](https://github.com/Frosthaven/zmk-driver-azoteq-iqs5xx)
 - [Frosthaven/cirque-input-module](https://github.com/Frosthaven/cirque-input-module)
+
+## Custom Circuit Board Design
+
+- JST port with line passthrough for undercarriage battery storage
+- Native support for dual nice!view displays
+- Native support for dual Alps EC11/EC12 encoders
+- Native support for heftier side mounted power switches
+- Native support for tenting puck
 
 ## Custom Shield Casing Design
 
